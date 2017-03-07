@@ -3,9 +3,9 @@
 A. GENERATE C CODE WITH ACADO
 
 1. Create folder and copy files:
-- Create a folder inside "~\ACADOtoolkit\examples\code_generation", for example "new160217"
-- Copy "getting_start.cpp" from "~\ACADOtoolkit\examples\code_generation\mpc_mhe" to "new160217"
-- Copy "CMakeList.txt" from "~ACADOtoolkit\examples\code_generation\mpc_mhe\crane_closed_loop" to "new160217"
+-Create a folder inside "~\ACADOtoolkit\examples\code_generation", for example "new160217"
+-Copy "getting_start.cpp" from "~\ACADOtoolkit\examples\code_generation\mpc_mhe" to "new160217"
+-Copy "CMakeList.txt" from "~ACADOtoolkit\examples\code_generation\mpc_mhe\crane_closed_loop" to "new160217"
 ("getting_start.cpp" is the optimization code, "CMakeList.txt" is list of command for cmake)
 
 2. Edit CMakeList files:
