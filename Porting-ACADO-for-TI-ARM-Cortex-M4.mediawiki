@@ -5,5 +5,7 @@ Hereby we describe a procedure to make ACADO generated code run on the ARM Corte
 = Software
 
 = Procedure
+Manually editing ACADO Code Generated C code: Hai's work with TI TM4C129 on Windows, using Code Composer Studio
+https://github.com/doanminhdang/acado/wiki/Import-code-from-ACADO's-output-to-microcontroller-using-Code-Composer-Studio
 
 = Result
